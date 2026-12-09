@@ -21,4 +21,5 @@ cp ~/.zprofile ./$HOME_FOLDER
 cp ~/.zshrc ./$HOME_FOLDER
 cp -r ~/.homebrew ./$HOME_FOLDER
 
-cp -r ~/.codex/AGENTS.md ./$CODEX_FOLDER
+cp ~/.codex/AGENTS.md ./$CODEX_FOLDER
+cp -r ~/.codex/skills ./$CODEX_FOLDER
