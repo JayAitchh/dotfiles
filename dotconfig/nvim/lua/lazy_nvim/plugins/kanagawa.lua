@@ -2,8 +2,9 @@ return {
     "rebelot/kanagawa.nvim",
     lazy = false,
     priority = 999,
-    opts = {},
-    config = function()
-        vim.cmd.colorscheme("kanagawa-wave")
+    opts = { transparent = true },
+    config = function(_, opts)
+        require("kanagawa").setup(opts)
+        vim.cmd.colorscheme("kanagawa-dragon")
     end,
 }

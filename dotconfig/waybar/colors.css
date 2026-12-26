@@ -1,0 +1,36 @@
+@define-color base #181616;
+@define-color glass_surface rgba(24, 22, 22, 0.74);
+@define-color glass_edge rgba(139, 164, 176, 0.28);
+@define-color glass_blue #A0B7C1;
+@define-color glass_green #9BA98C;
+@define-color mantle #0d0c0c;
+@define-color crust #0d0c0c;
+
+@define-color text #c5c9c5;
+@define-color white #c5c9c5;
+@define-color subtext0 #a6a69c;
+@define-color subtext1 #a6a69c;
+
+@define-color surface0 #282727;
+@define-color surface1 #393836;
+@define-color surface2 #4a4946;
+
+@define-color overlay0 #737c73;
+@define-color overlay1 #8a8a80;
+@define-color overlay2 #a6a69c;
+
+@define-color blue #8ba4b0;
+@define-color lavender #8992a7;
+@define-color sapphire #8ba4b0;
+@define-color sky #8ba4b0;
+@define-color teal #8ea4a2;
+@define-color green #8a9a7b;
+@define-color yellow #c4b28a;
+@define-color peach #b6927b;
+@define-color maroon #c4746e;
+@define-color red #c4746e;
+@define-color mauve #8992a7;
+@define-color pink #c4a0a0;
+@define-color flamingo #c4746e;
+@define-color rosewater #c4b28a;
+@define-color gray #737c73;

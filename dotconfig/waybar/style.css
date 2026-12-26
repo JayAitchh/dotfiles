@@ -1,0 +1,120 @@
+@import "colors.css";
+
+* {
+  color: @text;
+  border: 0px;
+  padding: 0px;
+  font-family: "FiraCode Nerd Font";
+  font-size: 16px;
+  font-weight: bold;
+}
+
+window#waybar {
+  background-color: rgba(0, 0, 0, 0);
+}
+
+.modules-left,
+.modules-right {
+  background-color: @glass_surface;
+  border: 1px solid @glass_edge;
+  border-radius: 14px;
+  margin: 4px 6px;
+  padding: 2px 6px;
+}
+
+#workspaces,
+#window,
+#tray,
+#clock,
+#language,
+#pulseaudio,
+#temperature,
+#cpu,
+#memory,
+#custom-gpu,
+#network {
+  background-color: transparent;
+  padding: 0px 5px 0px 5px;
+  margin-top: 0;
+  margin-bottom: 0;
+  border-radius: 0;
+}
+
+
+
+
+
+#idle_inhibitor {
+  color: @yellow;
+  padding-right: 5px;
+  margin-right: 5px;
+}
+
+
+
+#workspaces {
+  margin-right: 5px;
+}
+
+#workspaces button:hover * {
+  color: @red;
+}
+
+#workspaces button.active * {
+  color: @glass_green;
+}
+
+#window {
+  margin-right: 5px;
+}
+
+#clock {
+  color: @glass_blue;
+}
+
+#language {
+  color: @mauve;
+  margin-right: 5px;
+}
+
+#pulseaudio {
+  color: @flamingo;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-right: 5px;
+}
+
+#pulseaudio.muted {
+  color: @gray;
+}
+
+#temperature {
+  color: @sky;
+}
+
+#temperature.critical {
+  color: @red;
+}
+
+#cpu {
+  color: @sky;
+}
+
+#memory,
+#custom-gpu {
+  color: @sky;
+  margin-right: 5px;
+}
+
+#network {
+  color: @green;
+  margin-right: 5px;
+}
+
+#network.disabled {
+  color: @gray;
+}
+
+#network.disconnected {
+  color: @red;
+}

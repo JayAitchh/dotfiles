@@ -5,7 +5,8 @@ config.term = "wezterm"
 
 config.tab_bar_at_bottom = true
 
-config.color_scheme = "Kanagawa (Gogh)"
+config.color_scheme = "Kanagawa Dragon (Gogh)"
+config.window_background_opacity = 0.74
 config.window_padding = {
     left = 0,
     right = 0,
@@ -13,10 +14,10 @@ config.window_padding = {
     bottom = 0,
 }
 
-config.window_decorations = "RESIZE"
+config.window_decorations = "NONE"
 
 config.font = wezterm.font("FiraCode Nerd Font")
-config.font_size = 13
+config.font_size = 12
 
 config.leader = { key = "t", mods = "ALT", timeout_milliseconds = 1000 }
 config.default_cwd = "$HOME"
@@ -24,20 +25,18 @@ config.default_cwd = "$HOME"
 local sessionizer = wezterm.plugin.require("https://github.com/mikkasendke/sessionizer.wezterm")
 local schema = {
     wezterm.home_dir,
-    wezterm.home_dir .. "/.config/wezterm",
-    wezterm.home_dir .. "/.config/nvim",
+    wezterm.home_dir .. "/.config",
     wezterm.home_dir .. "/.codex",
 
     sessionizer.FdSearch({
         wezterm.home_dir .. "/Projects",
         max_depth = 5,
         include_submodules = true,
-        fd_path = "/opt/homebrew/bin/fd",
     }),
 
     processing = sessionizer.for_each_entry(function(entry)
         entry.label = entry.label:gsub(wezterm.home_dir, "~")
-        entry.label = "📁 " .. entry.label
+        entry.label = " " .. entry.label
     end),
 }
 

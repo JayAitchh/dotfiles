@@ -1,0 +1,16 @@
+[Unit]
+Description=Forgejo Git
+RequiresMountsFor=/mnt/disk1
+
+[Container]
+Image=codeberg.org/forgejo/forgejo:17.0.5
+ContainerName=forgejo
+PublishPort=127.0.0.1:8082:3000
+Volume=/mnt/disk1/forgejo/data:/data
+GroupAdd=keep-groups
+
+[Service]
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
