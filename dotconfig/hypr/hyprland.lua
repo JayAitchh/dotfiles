@@ -29,8 +29,10 @@ end)
 -------------------------------
 ---- ENVIRONMENT VARIABLES ----
 -------------------------------
-hl.env("XCURSOR_SIZE", "24")
-hl.env("HYPRCURSOR_SIZE", "24")
+hl.env("XCURSOR_THEME", "vimix-kanagawa-cursors-wave")
+hl.env("XCURSOR_SIZE", "28")
+hl.env("HYPRCURSOR_THEME", "vimix-kanagawa-hyprcursors-wave")
+hl.env("HYPRCURSOR_SIZE", "28")
 
 -----------------------
 ---- LOOK AND FEEL ----
@@ -93,6 +95,13 @@ hl.config({
     animations = {
         enabled = true,
     },
+})
+
+hl.layer_rule({
+    name = "dunst-blur",
+    match = { namespace = "^notifications$" },
+    blur = true,
+    ignore_alpha = 0.1,
 })
 
 -- Default curves and animations, see https://wiki.hypr.land/configuring/core/animations/
