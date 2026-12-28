@@ -5,7 +5,7 @@
     "margin": "0 0 0 0",
     "modules-left": ["clock", "hyprland/workspaces", "tray"],
     "modules-center": [],
-    "modules-right": ["hyprland/language", "pulseaudio", "temperature", "cpu", "memory", "custom/gpu", "network", ], 
+    "modules-right": ["hyprland/language", "pulseaudio", "temperature", "cpu", "memory", "custom/gpu", "custom/network", ],
 
     "hyprland/workspaces":{
 		"format": "{id}",
@@ -78,11 +78,11 @@
         "interval": 2
     },
 
-     "network": {
-        "format": "⚠  Disabled",
-        "format-wifi": "  {essid}",
-        "format-ethernet": "󰇄  Wired",
-        "format-disconnected": "⚠  Disconnected",
+    "custom/network": {
+        "exec": "python3 ~/.config/waybar/network.py",
+        "return-type": "json",
+        "interval": 2,
+        "escape": true,
         "on-click": "nm-connection-editor"
     },
 }

@@ -32,7 +32,7 @@ window#waybar {
 #cpu,
 #memory,
 #custom-gpu,
-#network {
+#custom-network {
   background-color: transparent;
   padding: 0px 5px 0px 5px;
   margin-top: 0;
@@ -106,15 +106,19 @@ window#waybar {
   margin-right: 5px;
 }
 
-#network {
+#custom-network {
   color: @green;
   margin-right: 5px;
 }
 
-#network.disabled {
+#custom-network.vpn {
+  color: @blue;
+}
+
+#custom-network.disabled {
   color: @gray;
 }
 
-#network.disconnected {
+#custom-network.disconnected {
   color: @red;
 }
