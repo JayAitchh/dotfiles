@@ -465,6 +465,7 @@ libnl
 libnm
 libnma
 libnma-common
+libnma-gtk4
 libnotify
 libnsl
 libnvme
@@ -636,6 +637,8 @@ net-tools
 netavark
 nettle
 networkmanager
+networkmanager-l2tp
+networkmanager-vpn-plugin-l2tp
 nftables
 nginx
 nm-connection-editor
@@ -694,6 +697,8 @@ poppler-glib
 poppler-qt6
 popt
 portaudio
+powerpanel
+powerpanel-debug
 ppp
 pps-tools
 procps-ng
@@ -762,6 +767,7 @@ ripgrep
 ripgrep-all
 rubberband
 rust
+rust-src
 sbc
 sbctl
 sdbus-cpp
@@ -799,6 +805,7 @@ sratom
 srt
 steam
 steam-devices
+strongswan
 sudo
 svt-av1
 syndication
@@ -845,6 +852,8 @@ vicinae-bin-debug
 vid.stab
 vim
 vim-runtime
+vimix-kanagawa-cursors
+vimix-kanagawa-hyprcursors
 virtiofsd
 vmaf
 volume_key
@@ -881,6 +890,7 @@ xdg-user-dirs
 xdg-utils
 xf86-input-libinput
 xkeyboard-config
+xl2tpd
 xorg-fonts-encodings
 xorg-server
 xorg-server-common
