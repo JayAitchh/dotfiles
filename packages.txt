@@ -46,6 +46,7 @@ cairomm
 cairomm-1.16
 capstone
 catatonit
+cdparanoia
 cifs-utils
 cjson
 compiler-rt
@@ -163,7 +164,9 @@ gsettings-desktop-schemas
 gsettings-system-schemas
 gsm
 gssdp
+gst-plugin-pipewire
 gst-plugins-bad-libs
+gst-plugins-base
 gst-plugins-base-libs
 gstreamer
 gtest
@@ -362,6 +365,7 @@ libasyncns
 libatasmart
 libatomic
 libavc1394
+libayatana-appindicator
 libb2
 libblake3
 libblockdev
@@ -575,6 +579,7 @@ libxtst
 libxv
 libxxf86vm
 libyaml
+libyuv
 libzip
 licenses
 lilv
@@ -768,6 +773,7 @@ ripgrep-all
 rubberband
 rust
 rust-src
+rustdesk
 sbc
 sbctl
 sdbus-cpp
@@ -786,6 +792,7 @@ shared-mime-info
 shc-debug
 simdjson
 slang
+slurp
 smbclient
 snappy
 sndio
@@ -805,7 +812,8 @@ sratom
 srt
 steam
 steam-devices
-strongswan
+strongswan-ikev1
+strongswan-ikev1-debug
 sudo
 svt-av1
 syndication
@@ -888,6 +896,7 @@ xdg-desktop-portal-gtk
 xdg-desktop-portal-hyprland
 xdg-user-dirs
 xdg-utils
+xdotool
 xf86-input-libinput
 xkeyboard-config
 xl2tpd
