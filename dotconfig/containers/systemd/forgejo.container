@@ -6,6 +6,7 @@ RequiresMountsFor=/mnt/disk1
 Image=codeberg.org/forgejo/forgejo:17.0.5
 ContainerName=forgejo
 PublishPort=127.0.0.1:8082:3000
+PublishPort=127.0.0.1:2222:22
 Volume=/mnt/disk1/forgejo/data:/data
 GroupAdd=keep-groups
 
