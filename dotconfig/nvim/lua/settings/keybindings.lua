@@ -1,4 +1,5 @@
 vim.keymap.set("n", "<leader>fe", ":Oil<CR>")
+vim.keymap.set("n", "<leader>o", "<cmd>Open<CR>", { desc = "Open externally" })
 
 -- Clipboard managing
 vim.keymap.set("n", "<leader>yy", '"+yy<CR>', { noremap = true })
