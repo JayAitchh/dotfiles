@@ -20,7 +20,8 @@ config.font = wezterm.font("FiraCode Nerd Font")
 config.font_size = 12
 
 config.leader = { key = "t", mods = "ALT", timeout_milliseconds = 1000 }
-config.default_cwd = "$HOME"
+config.default_cwd = wezterm.home_dir
+config.default_workspace = wezterm.home_dir
 
 local sessionizer = wezterm.plugin.require("https://github.com/mikkasendke/sessionizer.wezterm")
 local schema = {
