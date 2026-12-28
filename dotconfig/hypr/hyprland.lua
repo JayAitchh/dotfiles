@@ -18,7 +18,8 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("openrgb --startminimized --profile Off")
     hl.exec_cmd("hyprpaper &")
     hl.exec_cmd("waybar &")
-    hl.exec_cmd("kdeconnect-indicator &")
+    -- Give Waybar time to initialize its tray before KDE Connect registers.
+    hl.exec_cmd("sleep 2 && kdeconnect-indicator &")
     hl.exec_cmd("systemctl --user start llama.service &")
     hl.exec_cmd("hypridle &")
     hl.exec_cmd("zen-browser")
@@ -102,6 +103,7 @@ hl.layer_rule({
     match = { namespace = "^notifications$" },
     blur = true,
     ignore_alpha = 0.1,
+    no_screen_share = true,
 })
 
 -- Default curves and animations, see https://wiki.hypr.land/configuring/core/animations/
@@ -150,6 +152,7 @@ hl.config({
 ---------------
 hl.config({
     input = {
+        repeat_delay = 250,
         kb_layout    = "us,cz",
         kb_variant   = "",
         kb_model     = "",
